@@ -606,3 +606,9 @@ footer.site-footer {
   background: var(--slate);
   color: #FFFFFF;
 }
+
+/* Topic reference numbers (Research subtitle & Home interests) */
+.topic-refs { font-size: 0.9em; color: var(--ink-soft); }
+.topic-refs a { font-family: "IBM Plex Mono", monospace; }
+/* Poster year labels */
+.poster-list .yr { color: var(--brick); font-family: "IBM Plex Mono", monospace; font-size: 0.9em; margin-right: 2px; }
