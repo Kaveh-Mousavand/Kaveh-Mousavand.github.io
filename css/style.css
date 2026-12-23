@@ -612,9 +612,11 @@ footer.site-footer {
 .topic-refs a { font-family: "IBM Plex Mono", monospace; }
 /* Research areas line (above the publications list) */
 .research-areas { margin: 0 0 20px; line-height: 1.6; }
-.research-areas .ra-label { font-style: italic; color: #4a4e54; font-size: 1.32rem; }
+.research-areas .ra-label { font-style: italic; font-weight: 700; color: #4a4e54; }
 /* Posters: year in a left column; wrapped title aligns under the title, not the year */
 .poster-list { list-style: none; padding: 0; margin: 0 0 20px; }
 .poster-list li { display: flex; gap: 10px; align-items: baseline; margin-bottom: 8px; }
 .poster-list .yr { flex: 0 0 auto; color: var(--brick); font-family: "IBM Plex Mono", monospace; font-size: 0.9em; }
 .poster-list .p-body { flex: 1 1 auto; }
+.poster-list .p-related { display: block; margin-top: 3px; font-size: 0.85em; color: var(--ink-soft); }
+.poster-list .p-related a { color: var(--slate); }
